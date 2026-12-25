@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/lzhgus/menubloom/releases/latest"><img src="https://img.shields.io/github/v/release/lzhgus/menubloom?label=download&logo=apple&color=f08a4b" alt="最新版本"></a>
+  <a href="https://dl.lzhgus.com/menubloom/latest?src=readme"><img src="https://img.shields.io/github/v/release/lzhgus/menubloom?label=download&logo=apple&color=f08a4b" alt="最新版本"></a>
   <a href="LICENSE"><img src="https://img.shields.io/github/license/lzhgus/menubloom?color=blue" alt="MIT 许可证"></a>
   <a href="https://awesomemygo.dev/apps/menubloom"><img src="https://awesomemygo.dev/badge.svg" alt="已收录于 Awesome MyGo"></a>
 </p>
@@ -44,7 +44,7 @@ Menubloom 把这些功能放回访达的右键菜单，再加上开发者和重�
 
 ## 下载
 
-**[下载最新版本](https://github.com/lzhgus/menubloom/releases/latest)**：
+**[下载最新版本](https://dl.lzhgus.com/menubloom/latest?src=readme)**：
 经过签名和公证的通用版 App（Apple 芯片和 Intel 都可以），支持 macOS 12 及以上。
 
 1. 打开 DMG，把 **Menubloom** 拖到“应用程序”。
