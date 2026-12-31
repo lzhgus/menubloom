@@ -1,4 +1,7 @@
 (function () {
+  var dl = document.body.getAttribute('data-download');
+  if (dl) setTimeout(function () { location.assign(dl); }, 300);
+
   var nav = document.querySelector('.nav');
   if (nav) addEventListener('scroll', function () { nav.classList.toggle('scrolled', scrollY > 8); }, { passive: true });
 

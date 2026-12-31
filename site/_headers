@@ -9,3 +9,15 @@
 
 /*.png
   Cache-Control: public, max-age=86400
+
+/thanks
+  X-Robots-Tag: noindex, nofollow
+
+/thanks.html
+  X-Robots-Tag: noindex, nofollow
+
+/zh/thanks
+  X-Robots-Tag: noindex, nofollow
+
+/zh/thanks.html
+  X-Robots-Tag: noindex, nofollow
